@@ -1,0 +1,64 @@
+:root {
+  /* Color System: Gradient Background + White Primary + Red Secondary + Black Text + Obsidian Accent */
+  --color-white: #ffffff;
+  --color-surface: rgba(255, 255, 255, 0.86);
+  --color-surface-solid: #ffffff;
+  --color-surface-muted: #f7f4f4;
+  --color-surface-glass: rgba(255, 255, 255, 0.76);
+
+  --color-red: #d61f2c;
+  --color-red-hover: #b41824;
+  --color-red-soft: #fdecef;
+  --color-red-border: rgba(214, 31, 44, 0.22);
+
+  --color-text: #111113;
+  --color-text-secondary: #43434a;
+  --color-text-muted: #6a6a73;
+
+  --color-accent: #18181d;
+  --color-accent-hover: #2c2c34;
+  --color-accent-soft: #ececef;
+
+  --color-border: rgba(17, 17, 19, 0.09);
+  --color-border-strong: rgba(17, 17, 19, 0.16);
+
+  --color-success: #15803d;
+  --color-success-soft: #ecfdf3;
+  --color-error: #b91c1c;
+  --color-error-soft: #fef2f2;
+
+  /* Background Gradient */
+  --bg-gradient:
+    radial-gradient(65% 48% at 10% 8%, rgba(214, 31, 44, 0.085) 0%, rgba(255, 255, 255, 0) 60%),
+    radial-gradient(55% 45% at 92% 16%, rgba(24, 24, 29, 0.055) 0%, rgba(255, 255, 255, 0) 60%),
+    radial-gradient(50% 45% at 78% 72%, rgba(214, 31, 44, 0.065) 0%, rgba(255, 255, 255, 0) 65%),
+    linear-gradient(155deg, #ffffff 0%, #fcf6f7 36%, #f8ebed 68%, #f4f4f6 100%);
+
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Border Radius */
+  --radius-xs: 8px;
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 26px;
+  --radius-pill: 999px;
+
+  /* Shadows & Depth */
+  --shadow-sm: 0 2px 8px rgba(17, 17, 19, 0.045), 0 1px 2px rgba(17, 17, 19, 0.04);
+  --shadow-md: 0 12px 32px rgba(17, 17, 19, 0.07), 0 2px 8px rgba(17, 17, 19, 0.04);
+  --shadow-lg: 0 24px 64px rgba(17, 17, 19, 0.1), 0 4px 16px rgba(214, 31, 44, 0.05);
+  --shadow-red: 0 10px 24px rgba(214, 31, 44, 0.24);
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 180ms var(--ease-out);
+  --transition-base: 260ms var(--ease-out);
+  --transition-slow: 420ms var(--ease-out);
+
+  /* Layout */
+  --container-max: 1220px;
+  --nav-height: 74px;
+}
