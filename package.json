@@ -1,0 +1,31 @@
+{
+  "name": "kova-ai-chatbot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Production-ready custom database AI chatbot web application with friendly responses, memory saving, chat history, and secure backend API integration.",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "client": "vite",
+    "server": "node server/index.js",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "NODE_ENV=production node server/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.0",
+    "vite": "^6.0.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
